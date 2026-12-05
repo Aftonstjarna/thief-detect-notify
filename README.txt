@@ -45,6 +45,13 @@ Example .cfg snippet:
   detect_notify_duration 5000
   detect_notify_show_source 1
 
+Changelog
+---------
+v1.0
+  - Initial release: on-screen "[DETECTED]" HUD notification matching the
+    end-of-mission "Detected?" stat and Ghost achievement, with configurable
+    duration and optional source display.
+
 AI Notice
 ---------
 This mod and its documentation were created with AI assistance.
