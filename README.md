@@ -64,7 +64,7 @@ detect_notify_show_alert_level 1
 
 ## Changelog
 
-### v1.1
+### v1.1.0
 - Added self-contained Mod Configuration Menu (MCM) registration (`mcm.rml` +
   `mcm.lua`) exposing all 7 settings in **Extras** → **Mod Config**.
 - Added `detect_notify_repeat` option to flash `[DETECTED]` on every new

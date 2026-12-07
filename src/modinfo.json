@@ -1,6 +1,6 @@
 {
   "title": "Detection Notification",
   "author": "Aftonstjarna",
-  "version": "1.1",
+  "version": "1.1.0",
   "description": "Displays [DETECTED] notifications when detected (matching the end-level Detected? stat and Ghost achievement, with an option to notify on every new detection) and brief [CAUTION] / [DANGER] status updates."
 }

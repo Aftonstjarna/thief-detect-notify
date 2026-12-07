@@ -390,4 +390,4 @@ class DetectNotifyOverlay extends IDarkOverlayHandler {
 
 g_DetectNotifyOverlay <- DetectNotifyOverlay();
 DarkOverlay.AddHandler(g_DetectNotifyOverlay);
-print("[DetectNotify] Detection Notification v1.1 registered.");
+print("[DetectNotify] Detection Notification v1.1.0 registered.");
