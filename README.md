@@ -1,4 +1,4 @@
-# Detection Notification (`detect_notify.kpf`)
+# Detection Notification (`ae_dn.kpf`)
 
 **Author:** Aftonstjarna
 
@@ -15,10 +15,10 @@ save where you were already detected will not false-trigger the message.
 
 1. Open your *Thief: The Dark Project Remastered* install folder
    (In Steam: right-click the game → **Manage** → **Browse local files**).
-2. Copy `detect_notify.kpf` into the `mods/` folder.
+2. Copy `ae_dn.kpf` into the `mods/` folder.
 3. Launch the game, open **Extras** → **Mods**, enable **Detection Notification**,
    and click **Apply**.
-   *(Alternatively, add `kpf:/mods/detect_notify` to `mod_path` in `cam_user.cfg`.)*
+   *(Alternatively, add `kpf:/mods/ae_dn` to `mod_path` in `cam_user.cfg`.)*
 
 ## Configuration (Optional)
 
