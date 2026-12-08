@@ -6,8 +6,8 @@ import shutil
 import zipfile
 from pathlib import Path
 
-MOD_NAME = 'detect_notify'
-README_NAME = 'detect_notify-README.md'
+MOD_NAME = 'ae_dn'
+README_NAME = 'ae_dn-README.md'
 NON_EXTERNAL_DIRS = {"src", "dist", "build", "scripts", "tests", "docs", "__pycache__"}
 
 
